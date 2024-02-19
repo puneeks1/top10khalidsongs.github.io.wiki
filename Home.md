@@ -1,0 +1,5 @@
+Welcome to the ultimate guide to Khalid's top ten songs! Khalid has captivated audiences worldwide with his soulful voice and heartfelt lyrics. In this website, we take a deep dive into Khalid's discography to bring you the very best of his music.
+
+From chart-topping hits to hidden gems, we've curated a list of Khalid's most iconic songs that have resonated with fans across the globe. Whether you're a long-time Khalid enthusiast or just discovering his music, this website is your go-to resource for everything you need to know about his top tracks.
+
+Join us on a musical journey as we explore the stories behind the songs, the inspiration behind the lyrics, and the impact of Khalid's music on listeners everywhere. Get ready to immerse yourself in the world of Khalid's music and discover why he continues to be one of the most beloved artists of our time.
